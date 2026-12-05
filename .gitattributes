@@ -1,0 +1,20 @@
+
+# Preserve exact bytes of datasets and precomputed artifacts
+data/** -text
+
+# Consistent line endings for source code and documentation
+*.py text eol=lf
+*.md text eol=lf
+*.css text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+
+# Preserve binary files
+*.npz binary
+*.gpkg binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Dataset rules take precedence over general text rules
+data/** -text
