@@ -1,0 +1,31 @@
+{
+    "name": "Doha College - Al Wajba Campus",
+    "osm_name": "DOHA collage",
+    "osm_id": 1115121414,
+    "osm_type": "way",
+    "osm_class": "amenity",
+    "osm_amenity_type": "college",
+    "latitude": 25.3027993,
+    "longitude": 51.4041485,
+    "official_latitude": 25.302358333333334,
+    "official_longitude": 51.40582777777777,
+    "official_coordinates_within_bbox": true,
+    "official_address": "Al Niser Street, Al Wajba, Doha, Qatar",
+    "osm_address": "DOHA collage, Jeryan Al Saif Street, Al Wajba, Al Rayyan, Qatar",
+    "geometry_type": "Polygon",
+    "crs": "EPSG:4326",
+    "bounding_box": {
+        "west": 51.4018125,
+        "south": 25.3013404,
+        "east": 51.4068037,
+        "north": 25.3040485
+    },
+    "data_type": "Real",
+    "source": "OpenStreetMap via OSMnx and Nominatim",
+    "source_url": "https://www.openstreetmap.org/way/1115121414",
+    "official_source_url": "https://www.dohacollege.com/contact",
+    "coordinate_reference_url": "https://resources.finalsite.net/images/v1602581378/dohacollegecom/lqcnshqaexsw6q47rswc/Board-of-Governors-Report-2018-2019-V4.pdf",
+    "access_date": "2026-12-04",
+    "verified": true,
+    "notes": "School identity cross-checked with official sources. The original OSM name and amenity classification are preserved. The campus reference coordinates are not a verified bus entrance."
+}

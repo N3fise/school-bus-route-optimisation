@@ -1,0 +1,30 @@
+{
+    "source": "OpenStreetMap via OSMnx",
+    "network_type": "walk",
+    "school_name": "Doha College - Al Wajba Campus",
+    "center_latitude": 25.3027993,
+    "center_longitude": 51.4041485,
+    "download_radius_m": 8000,
+    "node_count": 16655,
+    "edge_count": 46752,
+    "crs": "epsg:4326",
+    "weakly_connected": true,
+    "distance_unit": "meters",
+    "collected_at": "2026-12-05T10:11:08.063626+00:00",
+    "graph_path": "data/processed/pedestrian_network.graphml",
+    "validation_checks": {
+        "Graph is not empty": true,
+        "Graph contains edges": true,
+        "Graph has CRS": true,
+        "All nodes have coordinates": true,
+        "All edges have valid lengths": true,
+        "Graph is weakly connected": true
+    },
+    "all_checks_passed": true,
+    "limitations": [
+        "OSM pedestrian network completeness may vary.",
+        "Network connectivity does not guarantee child pedestrian safety.",
+        "Crossing safety and accessibility require field verification.",
+        "Off-network connector distances are estimated geometrically."
+    ]
+}

@@ -1,0 +1,723 @@
+{
+    "valid_scenarios_tested": 8,
+    "valid_scenarios_passed": 8,
+    "invalid_inputs_tested": 8,
+    "seed_comparisons": 3,
+    "total_checks": 108,
+    "passed_checks": 108,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "minimum_supported_students": 10,
+    "maximum_supported_students": 200,
+    "default_bus_capacity": 30,
+    "default_bus_count": 4,
+    "average_generation_time_seconds": 0.0919,
+    "seed_diversity_results": [
+        {
+            "seed_a": 42,
+            "seed_b": 123,
+            "shared_pickup_nodes": 17,
+            "jaccard_similarity": 0.1189
+        },
+        {
+            "seed_a": 42,
+            "seed_b": 2026,
+            "shared_pickup_nodes": 17,
+            "jaccard_similarity": 0.1189
+        },
+        {
+            "seed_a": 123,
+            "seed_b": 2026,
+            "shared_pickup_nodes": 19,
+            "jaccard_similarity": 0.1348
+        }
+    ],
+    "scenario_results": [
+        {
+            "scenario_id": "S01",
+            "student_count": 10,
+            "random_seed": 42,
+            "unique_pickup_nodes": 10,
+            "total_demand": 10,
+            "mean_pickup_distance_m": 61.26,
+            "maximum_pickup_distance_m": 123.37,
+            "mean_school_distance_km": 3.187,
+            "minimum_buses_by_capacity": 1,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.0978,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S02",
+            "student_count": 50,
+            "random_seed": 42,
+            "unique_pickup_nodes": 50,
+            "total_demand": 50,
+            "mean_pickup_distance_m": 53.61,
+            "maximum_pickup_distance_m": 146.76,
+            "mean_school_distance_km": 2.976,
+            "minimum_buses_by_capacity": 2,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.058,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S03",
+            "student_count": 80,
+            "random_seed": 42,
+            "unique_pickup_nodes": 80,
+            "total_demand": 80,
+            "mean_pickup_distance_m": 56.96,
+            "maximum_pickup_distance_m": 136.38,
+            "mean_school_distance_km": 3.436,
+            "minimum_buses_by_capacity": 3,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.116,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S04",
+            "student_count": 100,
+            "random_seed": 42,
+            "unique_pickup_nodes": 100,
+            "total_demand": 100,
+            "mean_pickup_distance_m": 55.53,
+            "maximum_pickup_distance_m": 145.71,
+            "mean_school_distance_km": 3.342,
+            "minimum_buses_by_capacity": 4,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.0673,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S05",
+            "student_count": 150,
+            "random_seed": 42,
+            "unique_pickup_nodes": 150,
+            "total_demand": 150,
+            "mean_pickup_distance_m": 55.2,
+            "maximum_pickup_distance_m": 143.27,
+            "mean_school_distance_km": 3.23,
+            "minimum_buses_by_capacity": 5,
+            "default_fleet_capacity_sufficient": false,
+            "generation_time_seconds": 0.142,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S06",
+            "student_count": 200,
+            "random_seed": 42,
+            "unique_pickup_nodes": 200,
+            "total_demand": 200,
+            "mean_pickup_distance_m": 54.2,
+            "maximum_pickup_distance_m": 149.17,
+            "mean_school_distance_km": 3.284,
+            "minimum_buses_by_capacity": 7,
+            "default_fleet_capacity_sufficient": false,
+            "generation_time_seconds": 0.1078,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S07",
+            "student_count": 80,
+            "random_seed": 123,
+            "unique_pickup_nodes": 80,
+            "total_demand": 80,
+            "mean_pickup_distance_m": 53.45,
+            "maximum_pickup_distance_m": 130.5,
+            "mean_school_distance_km": 3.047,
+            "minimum_buses_by_capacity": 3,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.0636,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "S08",
+            "student_count": 80,
+            "random_seed": 2026,
+            "unique_pickup_nodes": 80,
+            "total_demand": 80,
+            "mean_pickup_distance_m": 52.05,
+            "maximum_pickup_distance_m": 132.71,
+            "mean_school_distance_km": 3.226,
+            "minimum_buses_by_capacity": 3,
+            "default_fleet_capacity_sufficient": true,
+            "generation_time_seconds": 0.0825,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "failed_checks": 0,
+            "status": "PASS"
+        }
+    ],
+    "checks": [
+        {
+            "scenario_id": "S01",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S01",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S02",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S03",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S04",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S05",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S06",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S07",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Correct student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Correct number of columns",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Unique student IDs",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Unique home candidates",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Unique pickup nodes",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "All pickup nodes are valid",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Pickup distance constraint satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "All records are synthetic",
+            "passed": true
+        },
+        {
+            "scenario_id": "S08",
+            "check": "Same seed produces identical dataset",
+            "passed": true
+        },
+        {
+            "scenario_id": "SEED-DIVERSITY",
+            "check": "Seeds 42 and 123 produce different pickup sets",
+            "passed": true
+        },
+        {
+            "scenario_id": "SEED-DIVERSITY",
+            "check": "Seeds 42 and 2026 produce different pickup sets",
+            "passed": true
+        },
+        {
+            "scenario_id": "SEED-DIVERSITY",
+            "check": "Seeds 123 and 2026 produce different pickup sets",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Negative student count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Zero student count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Below minimum count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Above maximum count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Excessive student count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Non-integer student count rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Negative random seed rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "INVALID-INPUT",
+            "check": "Non-integer random seed rejected",
+            "passed": true
+        },
+        {
+            "scenario_id": "DEFAULT-CONSISTENCY",
+            "check": "Saved default dataset matches regenerated data",
+            "passed": true
+        }
+    ],
+    "route_feasibility_evaluated": false,
+    "test_date": "2026-12-04",
+    "limitations": [
+        "Scenario generation tests do not establish route feasibility.",
+        "Minimum bus requirements are based on seat capacity only.",
+        "Generation times depend on hardware.",
+        "Different seeds may share some pickup locations."
+    ]
+}

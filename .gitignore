@@ -1,0 +1,60 @@
+# Python virtual environments
+venv/
+.venv/
+.venv_test/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Backups
+backups/
+
+# OSMnx temporary API cache
+/cache/
+
+# Generated runtime results
+data/results/*
+!data/results/.gitkeep
+
+# Precomputed default scenario solutions
+!data/results/basic_baseline_solution.json
+!data/results/optimised_solution.json
+!data/results/baseline_solution.json
+
+# Temporary matrix cache
+data/cache/*
+!data/cache/.gitkeep
+
+# Build files
+build/
+dist/
+*.egg-info/

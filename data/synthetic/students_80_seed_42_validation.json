@@ -1,0 +1,286 @@
+{
+    "scenario_id": "SCENARIO-080-SEED-42",
+    "student_count": 80,
+    "random_seed": 42,
+    "total_checks": 45,
+    "passed_checks": 45,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "categories": {
+        "Data Integrity": {
+            "total": 7,
+            "passed": 7,
+            "failed": 0
+        },
+        "Student Identity": {
+            "total": 6,
+            "passed": 6,
+            "failed": 0
+        },
+        "Source Consistency": {
+            "total": 9,
+            "passed": 9,
+            "failed": 0
+        },
+        "Network Validity": {
+            "total": 5,
+            "passed": 5,
+            "failed": 0
+        },
+        "Geographic Validity": {
+            "total": 6,
+            "passed": 6,
+            "failed": 0
+        },
+        "Distance Constraints": {
+            "total": 4,
+            "passed": 4,
+            "failed": 0
+        },
+        "Operational Parameters": {
+            "total": 6,
+            "passed": 6,
+            "failed": 0
+        },
+        "Reproducibility": {
+            "total": 2,
+            "passed": 2,
+            "failed": 0
+        }
+    },
+    "checks": [
+        {
+            "category": "Data Integrity",
+            "check": "Expected columns are present",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "Student count matches scenario",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "Student count matches metadata",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "No missing values",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "No duplicate rows",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "All student records are synthetic",
+            "passed": true
+        },
+        {
+            "category": "Data Integrity",
+            "check": "Numeric values are finite",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "Student IDs are unique",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "Home candidate IDs are unique",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "Pickup node IDs are unique",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "Pickup location IDs are unique",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "All students attend the selected school",
+            "passed": true
+        },
+        {
+            "category": "Student Identity",
+            "check": "Student ID format is valid",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "All selected homes exist in source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "Pickup assignments match source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "home_latitude matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "home_longitude matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "pickup_latitude matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "pickup_longitude matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "home_to_pickup_distance_m matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "distance_to_school_m matches source data",
+            "passed": true
+        },
+        {
+            "category": "Source Consistency",
+            "check": "Pickup location IDs match routing dataset",
+            "passed": true
+        },
+        {
+            "category": "Network Validity",
+            "check": "All student pickup nodes exist in graph",
+            "passed": true
+        },
+        {
+            "category": "Network Validity",
+            "check": "All pickup nodes reachable from depot",
+            "passed": true
+        },
+        {
+            "category": "Network Validity",
+            "check": "All pickup nodes can reach school",
+            "passed": true
+        },
+        {
+            "category": "Network Validity",
+            "check": "Pickup nodes do not overlap depot",
+            "passed": true
+        },
+        {
+            "category": "Network Validity",
+            "check": "Pickup nodes do not overlap school",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "Home coordinates are valid",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "Pickup coordinates are valid",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "No student homes inside school campus",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "No pickup points inside school campus",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "No student homes intersect mapped water",
+            "passed": true
+        },
+        {
+            "category": "Geographic Validity",
+            "check": "No pickup points intersect mapped water",
+            "passed": true
+        },
+        {
+            "category": "Distance Constraints",
+            "check": "Home-to-pickup distance limit satisfied",
+            "passed": true
+        },
+        {
+            "category": "Distance Constraints",
+            "check": "Catchment radius satisfied",
+            "passed": true
+        },
+        {
+            "category": "Distance Constraints",
+            "check": "Stored pickup distances are accurate",
+            "passed": true
+        },
+        {
+            "category": "Distance Constraints",
+            "check": "Stored school distances are accurate",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Each student requires one seat",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Total demand matches student count",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Pickup service duration matches configuration",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Ride time limit matches configuration",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Target arrival matches configuration",
+            "passed": true
+        },
+        {
+            "category": "Operational Parameters",
+            "check": "Shared pickup is disabled",
+            "passed": true
+        },
+        {
+            "category": "Reproducibility",
+            "check": "Same seed reproduces saved student dataset",
+            "passed": true
+        },
+        {
+            "category": "Reproducibility",
+            "check": "Random seed matches metadata",
+            "passed": true
+        }
+    ],
+    "route_feasibility_evaluated": false,
+    "validation_date": "2026-12-04",
+    "limitations": [
+        "Student records are synthetic.",
+        "Pickup distances are Euclidean.",
+        "Physical stop safety is not verified.",
+        "Ride time and arrival constraints will be evaluated during optimisation."
+    ]
+}

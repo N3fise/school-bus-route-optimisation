@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "school_boundary",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "bbox_west": 51.4018125, "bbox_south": 25.3013404, "bbox_east": 51.4068037, "bbox_north": 25.3040485, "place_id": 45338781, "osm_type": "way", "osm_id": 1115121414, "lat": 25.3027993, "lon": 51.4041485, "class": "amenity", "type": "college", "place_rank": 30, "importance": 4.4177157244175133e-05, "addresstype": "amenity", "name": "DOHA collage", "display_name": "DOHA collage, Jeryan Al Saif Street, Al Wajba, Al Rayyan, Qatar" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 51.4018125, 25.3033118 ], [ 51.4018288, 25.30244 ], [ 51.402039, 25.3024442 ], [ 51.4023448, 25.3024505 ], [ 51.4027908, 25.3024336 ], [ 51.4031528, 25.302383 ], [ 51.4038929, 25.3021592 ], [ 51.4055897, 25.3013404 ], [ 51.4066866, 25.3031481 ], [ 51.4068037, 25.3034517 ], [ 51.4067143, 25.3035437 ], [ 51.4031414, 25.3039241 ], [ 51.4019269, 25.3040485 ], [ 51.4018171, 25.3039852 ], [ 51.4018125, 25.3033118 ] ] ] } }
+]
+}

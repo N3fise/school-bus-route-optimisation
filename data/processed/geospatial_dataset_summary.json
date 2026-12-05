@@ -1,0 +1,70 @@
+{
+    "project": "School Bus Route Optimisation",
+    "school_name": "Doha College - Al Wajba Campus",
+    "city": "Doha",
+    "country": "Qatar",
+    "operation_type": "Morning Pickup",
+    "road_network": {
+        "node_count": 19403,
+        "edge_count": 42732,
+        "directed": true,
+        "strongly_connected": true,
+        "invalid_edge_count": 0,
+        "total_directed_edge_length_km": 4259.25
+    },
+    "residential_data": {
+        "residential_area_count": 73,
+        "downloaded_building_count": 36544,
+        "water_polygon_count": 27,
+        "initial_home_candidates": 2026,
+        "validated_home_candidates": 1841,
+        "rejected_home_candidates": 185,
+        "validation_rate_percent": 90.87
+    },
+    "routing_locations": {
+        "total_locations": 306,
+        "school_count": 1,
+        "depot_count": 1,
+        "pickup_point_count": 304,
+        "school_node_id": 9527773809,
+        "depot_node_id": 2611239250,
+        "all_reachable_from_depot": true,
+        "all_can_reach_school": true
+    },
+    "pickup_distance": {
+        "mean_m": 66.14,
+        "maximum_m": 149.71,
+        "method": "Projected Euclidean distance"
+    },
+    "scenario_readiness": {
+        "maximum_supported_students": 200,
+        "sufficient_home_candidates": true,
+        "sufficient_unique_pickup_nodes": true,
+        "student_generation_completed": true,
+        "route_optimisation_completed": false,
+        "student_validation_completed": true,
+        "student_scenario_testing_completed": true,
+        "default_student_count": 80,
+        "default_scenario_id": "SCENARIO-080-SEED-42"
+    },
+    "validation": {
+        "source_consistency": true,
+        "unique_location_ids": true,
+        "unique_routing_nodes": true,
+        "no_missing_location_values": true,
+        "valid_coordinates": true,
+        "network_reachability": true
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "integration_date": "2026-12-04",
+    "limitations": [
+        "School access node is not a verified bus entrance.",
+        "Depot is synthetic.",
+        "Home candidates do not represent real students.",
+        "Pickup nodes are not certified bus stops.",
+        "Home-to-pickup distances are not walking routes.",
+        "Travel times exclude live traffic.",
+        "Bus-specific road restrictions may be incomplete."
+    ]
+}

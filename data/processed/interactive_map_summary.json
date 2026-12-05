@@ -1,0 +1,61 @@
+{
+    "algorithm": "Google OR-Tools (Warm Start)",
+    "route_count": 4,
+    "assigned_student_markers": 80,
+    "unassigned_student_markers": 0,
+    "home_markers": 80,
+    "routes": [
+        {
+            "bus_id": "BUS-001",
+            "color": "#0D9488",
+            "student_count": 26,
+            "route_distance_km": 18.75462981110062,
+            "geometry_distance_km": 18.75462981110062,
+            "distance_matches": true,
+            "road_edge_count": 256,
+            "coordinate_count": 574,
+            "pickup_marker_count": 26
+        },
+        {
+            "bus_id": "BUS-002",
+            "color": "#2563EB",
+            "student_count": 21,
+            "route_distance_km": 23.369475932322587,
+            "geometry_distance_km": 23.369475932322587,
+            "distance_matches": true,
+            "road_edge_count": 248,
+            "coordinate_count": 526,
+            "pickup_marker_count": 21
+        },
+        {
+            "bus_id": "BUS-003",
+            "color": "#EA580C",
+            "student_count": 13,
+            "route_distance_km": 23.4512193811763,
+            "geometry_distance_km": 23.4512193811763,
+            "distance_matches": true,
+            "road_edge_count": 223,
+            "coordinate_count": 722,
+            "pickup_marker_count": 13
+        },
+        {
+            "bus_id": "BUS-004",
+            "color": "#9333EA",
+            "student_count": 20,
+            "route_distance_km": 18.150200509928553,
+            "geometry_distance_km": 18.150200509928553,
+            "distance_matches": true,
+            "road_edge_count": 221,
+            "coordinate_count": 531,
+            "pickup_marker_count": 20
+        }
+    ],
+    "total_checks": 10,
+    "passed_checks": 10,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "generation_time_seconds": 20.561685100008617,
+    "map_size_kb": 3347.353515625,
+    "road_geometry_source": "OpenStreetMap road network",
+    "map_path": "data/results/optimised_route_map.html"
+}

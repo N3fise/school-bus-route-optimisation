@@ -1,0 +1,40 @@
+{
+    "depot_id": "DEPOT-001",
+    "name": "Synthetic School Bus Depot",
+    "node_id": 2611239250,
+    "latitude": 25.275971499999997,
+    "longitude": 51.4082917,
+    "distance_to_school_m": 2999.92,
+    "road_distance_to_school_km": 3.599,
+    "estimated_direct_travel_time_minutes": 8.45,
+    "candidate_count": 2416,
+    "all_pickup_nodes_reachable": true,
+    "school_reachable": true,
+    "minimum_distance_m": 2000,
+    "maximum_distance_m": 4000,
+    "target_distance_m": 3000,
+    "allowed_road_types": [
+        "residential",
+        "secondary",
+        "tertiary",
+        "unclassified"
+    ],
+    "excluded_road_types": [
+        "motorway",
+        "motorway_link",
+        "primary",
+        "primary_link",
+        "trunk",
+        "trunk_link"
+    ],
+    "data_type": "Synthetic",
+    "source": "Synthetic depot selected from the real OpenStreetMap road network",
+    "access_date": "2026-12-04",
+    "limitations": [
+        "This is not an actual Mowasalat depot.",
+        "The location is a modelled routing origin.",
+        "Physical parking and depot facilities are not verified.",
+        "Travel time excludes live traffic.",
+        "School reference node is provisional."
+    ]
+}

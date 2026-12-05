@@ -1,0 +1,533 @@
+{
+    "status": "Ready",
+    "reference_routes": 8,
+    "multistop_routes": 1,
+    "total_checks": 124,
+    "passed_checks": 124,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "calculation_time_seconds": 2.9340861000018776,
+    "coordinate_reference_system": "EPSG:4326",
+    "coordinate_order": "Longitude, latitude",
+    "geometry_strategy": "Directed OSM edge geometry; node endpoints for edges without explicit geometry",
+    "multistop_summary": {
+        "route_id": "DEMO-001",
+        "route_type": "Demonstration",
+        "optimised": false,
+        "student_count": 5,
+        "stop_count": 7,
+        "leg_count": 6,
+        "distance_km": 20.401308459284515,
+        "driving_time_minutes": 31.53059231488324,
+        "pickup_service_minutes": 2.5,
+        "operation_time_minutes": 34.03059231488324,
+        "road_edge_count": 271,
+        "geometry_coordinate_count": 650,
+        "route_feasibility_evaluated": false
+    },
+    "checks": [
+        {
+            "check": "R01: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R01: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R01: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R01: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R01: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R01: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R01: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R01: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R01: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R01: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R01: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R01: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R01: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R01: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R02: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R02: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R02: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R02: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R02: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R02: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R02: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R02: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R02: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R02: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R02: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R02: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R02: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R02: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R03: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R03: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R03: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R03: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R03: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R03: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R03: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R03: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R03: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R03: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R03: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R03: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R03: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R03: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R04: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R04: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R04: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R04: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R04: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R04: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R04: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R04: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R04: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R04: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R04: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R04: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R04: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R04: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R05: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R05: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R05: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R05: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R05: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R05: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R05: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R05: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R05: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R05: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R05: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R05: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R05: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R05: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R06: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R06: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R06: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R06: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R06: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R06: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R06: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R06: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R06: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R06: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R06: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R06: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R06: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R06: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R07: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R07: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R07: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R07: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R07: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R07: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R07: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R07: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R07: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R07: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R07: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R07: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R07: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R07: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R08: Correct origin node",
+            "passed": true
+        },
+        {
+            "check": "R08: Correct destination node",
+            "passed": true
+        },
+        {
+            "check": "R08: Correct geometry start",
+            "passed": true
+        },
+        {
+            "check": "R08: Correct geometry end",
+            "passed": true
+        },
+        {
+            "check": "R08: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "R08: All coordinates are geographic",
+            "passed": true
+        },
+        {
+            "check": "R08: All selected directed edges exist",
+            "passed": true
+        },
+        {
+            "check": "R08: Edge count matches node path",
+            "passed": true
+        },
+        {
+            "check": "R08: Distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R08: Travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "R08: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "R08: Geometry source counts are consistent",
+            "passed": true
+        },
+        {
+            "check": "R08: Distance matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "R08: Time matches direct route engine",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Correct stop sequence",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Correct number of route legs",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Starts at depot",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Ends at school",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Total distance matches matrix",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Total travel time matches matrix",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: All road edges exist",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: All coordinates are finite",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Geometry is valid",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Leg distances sum correctly",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Leg travel times sum correctly",
+            "passed": true
+        },
+        {
+            "check": "Multi-stop: Pickup service time calculated correctly",
+            "passed": true
+        }
+    ],
+    "limitations": [
+        "The demonstration route is not optimised.",
+        "Physical bus accessibility is not verified.",
+        "Travel times exclude live traffic.",
+        "Route feasibility has not been evaluated.",
+        "Edge geometry is based on available OSM data."
+    ]
+}

@@ -1,0 +1,136 @@
+{
+    "status": "Ready",
+    "school_name": "Doha College - Al Wajba Campus",
+    "algorithm": "Dijkstra",
+    "path_objective": "Shortest Distance",
+    "road_network": {
+        "node_count": 19403,
+        "edge_count": 42732,
+        "directed": true,
+        "strongly_connected": true,
+        "live_traffic_included": false
+    },
+    "master_matrices": {
+        "location_count": 306,
+        "shape": [
+            306,
+            306
+        ],
+        "matrix_entries": 93636,
+        "directed_location_pairs": 93330,
+        "distance_unit": "metres",
+        "travel_time_unit": "seconds",
+        "pickup_service_time_included": false
+    },
+    "default_scenario": {
+        "student_count": 80,
+        "location_count": 82,
+        "matrix_shape": [
+            82,
+            82
+        ],
+        "depot_index": 0,
+        "school_index": 81,
+        "total_demand": 80
+    },
+    "performance": {
+        "cold_load_seconds": 0.12270010000065668,
+        "average_warm_load_ms": 0.43483999943418894,
+        "average_scenario_extraction_ms": 12.042912499964586,
+        "maximum_scenario_extraction_ms": 16.03410000097938,
+        "master_matrix_memory_kb": 1463.0625
+    },
+    "validation": {
+        "recorded_routing_integration_checks": 12,
+        "report_checks": 451,
+        "report_results": {
+            "shortest_path": {
+                "total": 107,
+                "passed": 107,
+                "failed": 0,
+                "valid": true
+            },
+            "distance_matrix": {
+                "total": 49,
+                "passed": 49,
+                "failed": 0,
+                "valid": true
+            },
+            "travel_time_matrix": {
+                "total": 60,
+                "passed": 60,
+                "failed": 0,
+                "valid": true
+            },
+            "route_geometry": {
+                "total": 124,
+                "passed": 124,
+                "failed": 0,
+                "valid": true
+            },
+            "matrix_cache": {
+                "total": 111,
+                "passed": 111,
+                "failed": 0,
+                "valid": true
+            }
+        },
+        "automated_unit_tests": 62,
+        "finalisation_checks": 20,
+        "finalisation_passed": 20,
+        "total_routing_checks_and_tests": 545,
+        "recorded_previous_data_checks": 201,
+        "combined_project_checks_and_tests": 746,
+        "all_checks_passed": true,
+        "checks": {
+            "Geospatial data ready": true,
+            "Synthetic student data ready": true,
+            "All required files exist": true,
+            "All previous reports passed": true,
+            "Master location count matches config": true,
+            "Master distance shape correct": true,
+            "Master time shape correct": true,
+            "Default student count matches config": true,
+            "Scenario location count correct": true,
+            "Scenario distance dimensions correct": true,
+            "Scenario time dimensions correct": true,
+            "Depot is first": true,
+            "School is last": true,
+            "Total demand matches student count": true,
+            "Saved distance matches cached scenario": true,
+            "Saved time matches cached scenario": true,
+            "Saved distance location order correct": true,
+            "Saved time location order correct": true,
+            "Automated regression tests passed": true,
+            "Master matrices are read-only": true
+        }
+    },
+    "files": {
+        "Scenario routing locations": "data/processed/default_scenario_routing_locations.csv",
+        "Master distance matrix": "data/processed/master_distance_matrix.npz",
+        "Default distance matrix": "data/processed/default_scenario_distance_matrix.npz",
+        "Master travel time matrix": "data/processed/master_travel_time_matrix.npz",
+        "Default travel time matrix": "data/processed/default_scenario_travel_time_matrix.npz",
+        "Shortest path validation": "data/results/shortest_path_validation.json",
+        "Distance matrix metadata": "data/processed/distance_matrix_metadata.json",
+        "Travel time matrix metadata": "data/processed/travel_time_matrix_metadata.json",
+        "Route geometry validation": "data/processed/route_geometry_validation.json",
+        "Cache performance report": "data/processed/matrix_cache_performance.json",
+        "Geometry validation map": "data/results/route_geometry_validation_map.html",
+        "Routing methodology": "data/sources/routing_methodology.md",
+        "Automated regression tests": "tests/test_routing_engine.py"
+    },
+    "route_geometry_ready": true,
+    "matrix_cache_ready": true,
+    "route_feasibility_evaluated": false,
+    "route_optimisation_completed": false,
+    "finalised_date": "2026-12-05",
+    "limitations": [
+        "Travel times use modelled road speeds.",
+        "No live traffic data is included.",
+        "Bus-specific accessibility is not fully verified.",
+        "Pickup safety is not independently verified.",
+        "New locations may require additional routing.",
+        "Route feasibility has not been evaluated."
+    ]
+}

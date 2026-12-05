@@ -1,0 +1,589 @@
+{
+    "status": "Ready",
+    "cache_strategy": "In-memory LRU cache with source signature",
+    "cold_load_time_seconds": 0.12270010000065668,
+    "average_warm_load_ms": 0.43483999943418894,
+    "warm_load_repetitions": 20,
+    "average_scenario_extraction_ms": 12.042912499964586,
+    "maximum_scenario_extraction_ms": 16.03410000097938,
+    "master_matrix_memory_kb": 1463.0625,
+    "cache_statistics_before_reset": {
+        "hits": 31,
+        "misses": 1,
+        "maxsize": 1,
+        "current_size": 1
+    },
+    "tested_scenarios": 8,
+    "total_checks": 111,
+    "passed_checks": 111,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "scenario_results": [
+        {
+            "scenario_id": "SCENARIO-010-SEED-42",
+            "student_count": 10,
+            "random_seed": 42,
+            "matrix_shape": [
+                12,
+                12
+            ],
+            "generation_time_ms": 166.18169999856036,
+            "extraction_time_ms": 14.376800005265977,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-050-SEED-42",
+            "student_count": 50,
+            "random_seed": 42,
+            "matrix_shape": [
+                52,
+                52
+            ],
+            "generation_time_ms": 64.12939999427181,
+            "extraction_time_ms": 15.14080000197282,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-080-SEED-42",
+            "student_count": 80,
+            "random_seed": 42,
+            "matrix_shape": [
+                82,
+                82
+            ],
+            "generation_time_ms": 78.41039999766508,
+            "extraction_time_ms": 10.603299997455906,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-100-SEED-42",
+            "student_count": 100,
+            "random_seed": 42,
+            "matrix_shape": [
+                102,
+                102
+            ],
+            "generation_time_ms": 79.8272999963956,
+            "extraction_time_ms": 10.521399999561254,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-150-SEED-42",
+            "student_count": 150,
+            "random_seed": 42,
+            "matrix_shape": [
+                152,
+                152
+            ],
+            "generation_time_ms": 127.31930000154534,
+            "extraction_time_ms": 16.03410000097938,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-200-SEED-42",
+            "student_count": 200,
+            "random_seed": 42,
+            "matrix_shape": [
+                202,
+                202
+            ],
+            "generation_time_ms": 81.61309999559307,
+            "extraction_time_ms": 10.310599995136727,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-080-SEED-123",
+            "student_count": 80,
+            "random_seed": 123,
+            "matrix_shape": [
+                82,
+                82
+            ],
+            "generation_time_ms": 61.8386999994982,
+            "extraction_time_ms": 9.372699998493772,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        },
+        {
+            "scenario_id": "SCENARIO-080-SEED-2026",
+            "student_count": 80,
+            "random_seed": 2026,
+            "matrix_shape": [
+                82,
+                82
+            ],
+            "generation_time_ms": 60.773500001232605,
+            "extraction_time_ms": 9.983600000850856,
+            "total_checks": 12,
+            "passed_checks": 12,
+            "status": "PASS"
+        }
+    ],
+    "checks": [
+        {
+            "check": "Cached object is reused",
+            "passed": true
+        },
+        {
+            "check": "Distance master is read-only",
+            "passed": true
+        },
+        {
+            "check": "Time master is read-only",
+            "passed": true
+        },
+        {
+            "check": "Expected cache hits",
+            "passed": true
+        },
+        {
+            "check": "Expected cache misses",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-010-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-050-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-100-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-150-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-200-SEED-42: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-123: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Correct location count",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Correct distance dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Correct time dimensions",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Distance values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Time values match master",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Distance diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Time diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: All distances are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: All times are finite",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Depot is first",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: School is last",
+            "passed": true
+        },
+        {
+            "check": "SCENARIO-080-SEED-2026: Unique master indices",
+            "passed": true
+        },
+        {
+            "check": "Repeated distance extraction is reproducible",
+            "passed": true
+        },
+        {
+            "check": "Repeated time extraction is reproducible",
+            "passed": true
+        },
+        {
+            "check": "Scenario distance does not share master memory",
+            "passed": true
+        },
+        {
+            "check": "Scenario time does not share master memory",
+            "passed": true
+        },
+        {
+            "check": "Distance cache protected from scenario mutation",
+            "passed": true
+        },
+        {
+            "check": "Time cache protected from scenario mutation",
+            "passed": true
+        },
+        {
+            "check": "Cache reset clears stored object",
+            "passed": true
+        },
+        {
+            "check": "Reload creates a new cache object",
+            "passed": true
+        },
+        {
+            "check": "Reloaded distance values are unchanged",
+            "passed": true
+        },
+        {
+            "check": "Reloaded time values are unchanged",
+            "passed": true
+        }
+    ],
+    "limitations": [
+        "Cache is local to the Python process.",
+        "Source changes trigger cache reload.",
+        "Source changes may require matrix regeneration.",
+        "New locations outside the master matrix require additional routing calculations.",
+        "Benchmark results depend on hardware.",
+        "Optimisation runtime is not included."
+    ]
+}

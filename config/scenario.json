@@ -1,0 +1,224 @@
+{
+    "project": {
+        "name": "School Bus Route Optimisation",
+        "organisation": "Mowasalat (Karwa)",
+        "city": "Doha",
+        "country": "Qatar",
+        "currency": "QAR",
+        "scenario_type": "Morning Pickup"
+    },
+    "school": {
+        "name": "Doha College - Al Wajba Campus",
+        "latitude": 25.3027993,
+        "longitude": 51.4041485,
+        "osm_id": 1115121414,
+        "verified": true,
+        "bell_time": "07:00",
+        "target_arrival_time": "06:50",
+        "osm_type": "way",
+        "routing_node_id": 9527773809,
+        "location_type": "Real",
+        "access_node_type": "Modelled",
+        "bus_entrance_verified": false
+    },
+    "depot": {
+        "latitude": 25.275971499999997,
+        "longitude": 51.4082917,
+        "data_source": "Synthetic",
+        "name": "Synthetic School Bus Depot",
+        "node_id": 2611239250,
+        "road_network_validated": true,
+        "actual_facility_verified": false
+    },
+    "students": {
+        "default_count": 80,
+        "min_count": 10,
+        "max_count": 200,
+        "catchment_radius_km": 5,
+        "random_seed": 42,
+        "pickup_service_seconds": 30,
+        "max_ride_time_minutes": 45,
+        "location_source": "Synthetic",
+        "home_candidate_count": 1841,
+        "available_pickup_nodes": 304,
+        "maximum_home_to_pickup_distance_m": 150,
+        "pickup_distance_method": "Projected Euclidean distance",
+        "generation_status": "Ready",
+        "default_scenario_id": "SCENARIO-080-SEED-42",
+        "default_dataset_path": "data/synthetic/students_80_seed_42.csv",
+        "metadata_path": "data/synthetic/students_80_seed_42_metadata.json",
+        "validation_report_path": "data/synthetic/students_80_seed_42_validation.json",
+        "scenario_test_report_path": "data/synthetic/student_scenario_test_report.json",
+        "summary_path": "data/synthetic/student_dataset_summary.json",
+        "unique_pickup_per_student": true,
+        "reproducible_generation": true,
+        "automated_validation_passed": true,
+        "supported_range_tested": true,
+        "student_validation_checks": 45,
+        "scenario_validation_checks": 108
+    },
+    "fleet": {
+        "default_bus_count": 4,
+        "max_bus_count": 12,
+        "default_capacity": 30,
+        "fuel_type": "Diesel",
+        "bus_types": [
+            {
+                "name": "Small School Bus",
+                "capacity": 20,
+                "fuel_consumption_l_per_100km": 20
+            },
+            {
+                "name": "Medium School Bus",
+                "capacity": 30,
+                "fuel_consumption_l_per_100km": 28
+            },
+            {
+                "name": "Large School Bus",
+                "capacity": 40,
+                "fuel_consumption_l_per_100km": 36
+            },
+            {
+                "name": "Extra Large School Bus",
+                "capacity": 50,
+                "fuel_consumption_l_per_100km": 40
+            }
+        ]
+    },
+    "fuel": {
+        "diesel_price_qar_per_liter": 2.05,
+        "price_reference_month": "2026-12",
+        "idling_included": false,
+        "maintenance_included": false,
+        "driver_cost_included": false
+    },
+    "road_network": {
+        "source": "OpenStreetMap",
+        "network_type": "drive",
+        "download_radius_m": 8000,
+        "pickup_highway_types": [
+            "residential",
+            "living_street"
+        ],
+        "node_count": 19403,
+        "edge_count": 42732,
+        "strongly_connected": true,
+        "projected_crs": "EPSG:32639",
+        "geographic_crs": "EPSG:4326",
+        "graph_path": "data/processed/road_network.graphml",
+        "live_traffic_included": false
+    },
+    "optimisation": {
+    "baseline_method": "Nearest Neighbour",
+    "solver": "Google OR-Tools",
+    "objective": "Minimise Total Distance",
+    "first_solution_strategy": "PARALLEL_CHEAPEST_INSERTION",
+    "local_search_metaheuristic": "GUIDED_LOCAL_SEARCH",
+    "time_limit_seconds": 30,
+    "allow_unassigned_students": false,
+    "warm_start_enabled": true,
+    "initial_solution_method": "Geographical Clustering + Local Search",
+    "initial_solution_attempts": 100
+    },
+    "shared_pickup": {
+        "enabled": false,
+        "max_walking_distance_m": 300
+    },
+    "geospatial_data": {
+        "status": "Ready",
+        "source": "OpenStreetMap via OSMnx",
+        "total_routing_locations": 306,
+        "automated_validation_passed": true,
+        "total_validation_checks": 33,
+        "passed_validation_checks": 33,
+        "failed_validation_checks": 0,
+        "routing_locations_path": "data/processed/routing_locations.csv",
+        "home_candidates_path": "data/processed/validated_home_points.csv",
+        "summary_path": "data/processed/geospatial_dataset_summary.json",
+        "validation_report_path": "data/processed/geospatial_validation_report.json",
+        "documentation_path": "data/sources/geospatial_sources.md",
+        "finalised_date": "2026-12-04"
+    },
+    "student_data": {
+        "status": "Ready",
+        "data_type": "Synthetic",
+        "default_scenario_id": "SCENARIO-080-SEED-42",
+        "default_student_count": 80,
+        "default_random_seed": 42,
+        "summary_path": "data/synthetic/student_dataset_summary.json",
+        "documentation_path": "data/sources/student_data_methodology.md",
+        "map_path": "data/results/student_distribution_80_seed_42.html",
+        "map_generated": true,
+        "route_feasibility_evaluated": false,
+        "finalised_date": "2026-12-04"
+    },
+    "routing_engine": {
+        "status": "Ready",
+        "algorithm": "Dijkstra",
+        "path_objective": "Shortest Distance",
+        "master_location_count": 306,
+        "distance_unit": "metres",
+        "travel_time_unit": "seconds",
+        "master_distance_matrix_path": "data/processed/master_distance_matrix.npz",
+        "master_travel_time_matrix_path": "data/processed/master_travel_time_matrix.npz",
+        "default_scenario_locations_path": "data/processed/default_scenario_routing_locations.csv",
+        "summary_path": "data/processed/routing_engine_summary.json",
+        "documentation_path": "data/sources/routing_methodology.md",
+        "matrix_cache_enabled": true,
+        "route_geometry_ready": true,
+        "automated_validation_passed": true,
+        "automated_unit_tests": 62,
+        "total_checks_and_tests": 545,
+        "pickup_service_time_included": false,
+        "route_feasibility_evaluated": false,
+        "route_optimisation_completed": false,
+        "finalised_date": "2026-12-05"
+    },
+    "baseline": {
+        "status": "Ready",
+        "primary_comparison_method": "Basic Nearest Neighbour",
+        "secondary_method": "Constrained Nearest Neighbour",
+        "summary_path": "data/processed/baseline_summary.json",
+        "automated_validation_passed": true,
+        "validation_checks": 360,
+        "default_results": [
+            {
+                "algorithm": "Basic Nearest Neighbour",
+                "student_count": 80,
+                "assigned_students": 80,
+                "unassigned_students": 0,
+                "coverage_percent": 100.0,
+                "available_buses": 4,
+                "used_buses": 3,
+                "distance_km": 91.66734117354957,
+                "mean_ride_time_minutes": 37.03734774978015,
+                "max_ride_time_minutes": 86.52133489608404,
+                "ride_time_violations": 26,
+                "computation_time_seconds": 0.03640290000475943,
+                "complete_coverage": true,
+                "operationally_feasible": false,
+                "validation_checks": 20,
+                "passed_checks": 20
+            },
+            {
+                "algorithm": "Constrained Nearest Neighbour",
+                "student_count": 80,
+                "assigned_students": 69,
+                "unassigned_students": 11,
+                "coverage_percent": 86.25,
+                "available_buses": 4,
+                "used_buses": 4,
+                "distance_km": 87.8278864050123,
+                "mean_ride_time_minutes": 25.47549360765172,
+                "max_ride_time_minutes": 44.57877586943595,
+                "ride_time_violations": 0,
+                "computation_time_seconds": 1.3320283999928506,
+                "complete_coverage": false,
+                "operationally_feasible": false,
+                "validation_checks": 20,
+                "passed_checks": 20
+            }
+        ],
+        "optimised_solver_completed": false
+    }
+}

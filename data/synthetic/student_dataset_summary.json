@@ -1,0 +1,55 @@
+{
+    "status": "Ready",
+    "scenario_id": "SCENARIO-080-SEED-42",
+    "school_name": "Doha College - Al Wajba Campus",
+    "student_count": 80,
+    "random_seed": 42,
+    "minimum_supported_students": 10,
+    "maximum_supported_students": 200,
+    "unique_home_candidates": 80,
+    "unique_pickup_nodes": 80,
+    "total_demand": 80,
+    "column_count": 16,
+    "missing_values": 0,
+    "mean_home_to_pickup_distance_m": 56.96,
+    "maximum_home_to_pickup_distance_m": 136.38,
+    "mean_home_to_school_distance_km": 3.436,
+    "maximum_home_to_school_distance_km": 4.996,
+    "validation": {
+        "geospatial_checks": 33,
+        "student_checks": 45,
+        "scenario_checks": 108,
+        "total_previous_checks": 186,
+        "total_previous_passed": 186,
+        "total_previous_failed": 0,
+        "finalisation_checks": 15,
+        "finalisation_passed": 15,
+        "all_checks_passed": true
+    },
+    "scenario_testing": {
+        "valid_scenarios_tested": 8,
+        "valid_scenarios_passed": 8,
+        "invalid_inputs_tested": 8,
+        "average_generation_time_seconds": 0.0919
+    },
+    "files": {
+        "student_dataset": "data/synthetic/students_80_seed_42.csv",
+        "metadata": "data/synthetic/students_80_seed_42_metadata.json",
+        "validation_report": "data/synthetic/students_80_seed_42_validation.json",
+        "scenario_results": "data/synthetic/student_scenario_test_results.csv",
+        "scenario_test_report": "data/synthetic/student_scenario_test_report.json",
+        "distribution_map": "data/results/student_distribution_80_seed_42.html",
+        "documentation": "data/sources/student_data_methodology.md"
+    },
+    "data_type": "Synthetic",
+    "shared_pickup_enabled": false,
+    "route_feasibility_evaluated": false,
+    "route_optimisation_completed": false,
+    "finalised_date": "2026-12-04",
+    "limitations": [
+        "No actual student records are used.",
+        "Pickup distances are Euclidean.",
+        "Physical pickup safety is not verified.",
+        "Route feasibility has not been evaluated."
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "school_name": "Doha College - Al Wajba Campus",
+    "catchment_radius_m": 5000,
+    "residential_area_count": 73,
+    "downloaded_building_count": 36544,
+    "water_polygon_count": 27,
+    "candidate_home_count": 2026,
+    "minimum_building_area_m2": 30,
+    "residential_building_types": [
+        "house",
+        "apartments",
+        "residential",
+        "detached",
+        "semidetached_house",
+        "terrace",
+        "villa"
+    ],
+    "generic_building_requires_residential_landuse": true,
+    "school_campus_excluded": true,
+    "water_intersection_filter_applied": true,
+    "road_access_validated": true,
+    "projected_crs": "EPSG:32639",
+    "source": "OpenStreetMap via OSMnx",
+    "source_url": "https://www.openstreetmap.org/",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "access_date": "2026-12-04",
+    "limitations": [
+        "OSM building and land-use tags may be incomplete.",
+        "Candidate points do not represent actual students.",
+        "Generic buildings in residential areas are proxies.",
+        "Mapped water coverage may be incomplete.",
+        "Road access will be validated in the next stage."
+    ],
+    "validated_candidate_count": 1841
+}

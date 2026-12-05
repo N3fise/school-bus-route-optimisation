@@ -1,0 +1,30 @@
+{
+    "input_candidate_count": 2026,
+    "validated_candidate_count": 1841,
+    "rejected_candidate_count": 185,
+    "eligible_road_edge_count": 32016,
+    "eligible_pickup_node_count": 12035,
+    "unique_assigned_pickup_nodes": 304,
+    "allowed_highway_types": [
+        "living_street",
+        "residential"
+    ],
+    "maximum_home_to_pickup_distance_m": 150,
+    "mean_home_to_pickup_distance_m": 66.14,
+    "median_home_to_pickup_distance_m": 59.25,
+    "maximum_observed_pickup_distance_m": 149.71,
+    "validation_rate_percent": 90.87,
+    "all_pickup_nodes_in_graph": true,
+    "road_network_strongly_connected": true,
+    "distance_method": "Euclidean distance in EPSG:32639",
+    "source": "OpenStreetMap via OSMnx",
+    "access_date": "2026-12-04",
+    "limitations": [
+        "Pickup locations are modelled road nodes.",
+        "Distance is straight-line, not walking distance.",
+        "Physical stopping safety is not verified.",
+        "OSM access restrictions may be incomplete.",
+        "Multiple home candidates may share a road node.",
+        "Vehicle-specific dimensional restrictions are not fully enforced."
+    ]
+}

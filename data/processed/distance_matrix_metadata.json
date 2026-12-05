@@ -1,0 +1,431 @@
+{
+    "status": "Ready",
+    "algorithm": "Single-source Dijkstra",
+    "edge_weight": "length",
+    "distance_unit": "metres",
+    "matrix_dtype": "float64",
+    "directed_network": true,
+    "dijkstra_calls": 306,
+    "master_matrix_shape": [
+        306,
+        306
+    ],
+    "scenario_matrix_shape": [
+        82,
+        82
+    ],
+    "generation_time_seconds": 22.865818699996453,
+    "scenario_extraction_time_seconds": 0.002032700002018828,
+    "master_statistics": {
+        "location_count": 306,
+        "matrix_entries": 93636,
+        "directed_location_pairs": 93330,
+        "minimum_distance_m": 6.78818384088337,
+        "maximum_distance_m": 12333.760344391061,
+        "mean_distance_m": 5976.766028816427,
+        "median_distance_m": 5979.655584985101,
+        "standard_deviation_m": 3082.9356412408274,
+        "asymmetric_location_pairs": 44297,
+        "total_unordered_location_pairs": 46665,
+        "asymmetric_pair_percentage": 94.92553305475195,
+        "maximum_directional_difference_m": 3766.279840296581,
+        "memory_size_kb": 731.53125
+    },
+    "scenario_statistics": {
+        "location_count": 82,
+        "matrix_entries": 6724,
+        "directed_location_pairs": 6642,
+        "minimum_distance_m": 7.8625563287650255,
+        "maximum_distance_m": 11854.376888209885,
+        "mean_distance_m": 6161.206853873672,
+        "median_distance_m": 6249.689426853636,
+        "standard_deviation_m": 3164.338175805633,
+        "asymmetric_location_pairs": 3165,
+        "total_unordered_location_pairs": 3321,
+        "asymmetric_pair_percentage": 95.3026196928636,
+        "maximum_directional_difference_m": 2961.2579934095793,
+        "memory_size_kb": 52.53125
+    },
+    "geographic_violations": 0,
+    "triangle_inequality_violations": 0,
+    "total_checks": 49,
+    "passed_checks": 49,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "checks": [
+        {
+            "check": "Master: Matrix has correct dimensions",
+            "passed": true
+        },
+        {
+            "check": "Master: Matrix contains finite values",
+            "passed": true
+        },
+        {
+            "check": "Master: Matrix contains no negative distances",
+            "passed": true
+        },
+        {
+            "check": "Master: Matrix diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "Master: All distinct locations have positive distance",
+            "passed": true
+        },
+        {
+            "check": "Master: Location IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Master: Node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Master: Matrix contains no unreachable locations",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Matrix has correct dimensions",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Matrix contains finite values",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Matrix contains no negative distances",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Matrix diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "Scenario: All distinct locations have positive distance",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Location IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Matrix contains no unreachable locations",
+            "passed": true
+        },
+        {
+            "check": "Geographic lower-bound validation",
+            "passed": true
+        },
+        {
+            "check": "Triangle inequality satisfied",
+            "passed": true
+        },
+        {
+            "check": "Reference route DEPOT-001 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference route DEPOT-001 -> PICKUP-0225",
+            "passed": true
+        },
+        {
+            "check": "Reference route PICKUP-0225 -> PICKUP-0198",
+            "passed": true
+        },
+        {
+            "check": "Reference route PICKUP-0198 -> PICKUP-0225",
+            "passed": true
+        },
+        {
+            "check": "Reference route PICKUP-0225 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference route PICKUP-0143 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference route SCHOOL-001 -> DEPOT-001",
+            "passed": true
+        },
+        {
+            "check": "Reference route DEPOT-001 -> DEPOT-001",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0025 -> PICKUP-0212",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0026 -> PICKUP-0235",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0027 -> PICKUP-0168",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0054 -> PICKUP-0282",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0060 -> PICKUP-0027",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0083 -> PICKUP-0192",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0122 -> PICKUP-0250",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0131 -> PICKUP-0261",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0136 -> PICKUP-0068",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0152 -> PICKUP-0112",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0156 -> PICKUP-0038",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0160 -> PICKUP-0297",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0165 -> PICKUP-0134",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0199 -> PICKUP-0133",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0218 -> PICKUP-0239",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0224 -> PICKUP-0231",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0238 -> PICKUP-0196",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0255 -> PICKUP-0136",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0261 -> PICKUP-0252",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0270 -> PICKUP-0018",
+            "passed": true
+        },
+        {
+            "check": "Depot is first scenario location",
+            "passed": true
+        },
+        {
+            "check": "School is last scenario location",
+            "passed": true
+        },
+        {
+            "check": "Scenario size matches student count",
+            "passed": true
+        }
+    ],
+    "sampled_routes": [
+        {
+            "origin_location": "PICKUP-0025",
+            "destination_location": "PICKUP-0212",
+            "matrix_distance_m": 4647.795349460706,
+            "route_distance_m": 4647.795349460706,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0026",
+            "destination_location": "PICKUP-0235",
+            "matrix_distance_m": 32.66236537264013,
+            "route_distance_m": 32.66236537264013,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0027",
+            "destination_location": "PICKUP-0168",
+            "matrix_distance_m": 6175.804526064277,
+            "route_distance_m": 6175.804526064277,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0054",
+            "destination_location": "PICKUP-0282",
+            "matrix_distance_m": 7850.241226757182,
+            "route_distance_m": 7850.241226757182,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0060",
+            "destination_location": "PICKUP-0027",
+            "matrix_distance_m": 6242.286218837312,
+            "route_distance_m": 6242.286218837312,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0083",
+            "destination_location": "PICKUP-0192",
+            "matrix_distance_m": 3366.535985201253,
+            "route_distance_m": 3366.535985201253,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0122",
+            "destination_location": "PICKUP-0250",
+            "matrix_distance_m": 8982.7042617095,
+            "route_distance_m": 8982.7042617095,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0131",
+            "destination_location": "PICKUP-0261",
+            "matrix_distance_m": 536.7575966059433,
+            "route_distance_m": 536.7575966059433,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0136",
+            "destination_location": "PICKUP-0068",
+            "matrix_distance_m": 5730.21458752803,
+            "route_distance_m": 5730.21458752803,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0152",
+            "destination_location": "PICKUP-0112",
+            "matrix_distance_m": 10439.853886133114,
+            "route_distance_m": 10439.853886133114,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0156",
+            "destination_location": "PICKUP-0038",
+            "matrix_distance_m": 2226.6065914652004,
+            "route_distance_m": 2226.6065914652004,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0160",
+            "destination_location": "PICKUP-0297",
+            "matrix_distance_m": 3309.3522604389946,
+            "route_distance_m": 3309.3522604389946,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0165",
+            "destination_location": "PICKUP-0134",
+            "matrix_distance_m": 2157.29662731853,
+            "route_distance_m": 2157.29662731853,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0199",
+            "destination_location": "PICKUP-0133",
+            "matrix_distance_m": 5787.91944071317,
+            "route_distance_m": 5787.91944071317,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0218",
+            "destination_location": "PICKUP-0239",
+            "matrix_distance_m": 10686.383015516169,
+            "route_distance_m": 10686.383015516169,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0224",
+            "destination_location": "PICKUP-0231",
+            "matrix_distance_m": 9887.603304813907,
+            "route_distance_m": 9887.603304813907,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0238",
+            "destination_location": "PICKUP-0196",
+            "matrix_distance_m": 4851.181704029656,
+            "route_distance_m": 4851.181704029656,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0255",
+            "destination_location": "PICKUP-0136",
+            "matrix_distance_m": 8361.882644229228,
+            "route_distance_m": 8361.882644229228,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0261",
+            "destination_location": "PICKUP-0252",
+            "matrix_distance_m": 4934.700056723204,
+            "route_distance_m": 4934.700056723204,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0270",
+            "destination_location": "PICKUP-0018",
+            "matrix_distance_m": 7370.3578524717295,
+            "route_distance_m": 7370.3578524717295,
+            "absolute_difference_m": 0.0,
+            "passed": true
+        }
+    ],
+    "source_fingerprints": {
+        "road_network_sha256": "a00daed2abdebc52d8a64f7ad227dc139dc987fa63a876429dc5316c695d0ead",
+        "routing_locations_sha256": "5149470506bd87d0ef12548c451b39bd7ddc24cc7849fca4cec4861a9ad2d0b3"
+    },
+    "files": {
+        "master_matrix": "data/processed/master_distance_matrix.npz",
+        "scenario_matrix": "data/processed/default_scenario_distance_matrix.npz",
+        "master_csv": "data/results/master_distance_matrix.csv",
+        "scenario_csv": "data/results/default_scenario_distance_matrix.csv"
+    },
+    "limitations": [
+        "Distances follow the general directed road network.",
+        "Physical school bus accessibility has not been fully verified.",
+        "Shortest-distance paths are not necessarily fastest paths.",
+        "Travel times are calculated in a separate stage."
+    ]
+}

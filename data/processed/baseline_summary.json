@@ -1,0 +1,58 @@
+{
+    "status": "Ready",
+    "algorithms": [
+        "Basic Nearest Neighbour",
+        "Constrained Nearest Neighbour"
+    ],
+    "default_results": [
+        {
+            "algorithm": "Basic Nearest Neighbour",
+            "student_count": 80,
+            "assigned_students": 80,
+            "unassigned_students": 0,
+            "coverage_percent": 100.0,
+            "available_buses": 4,
+            "used_buses": 3,
+            "distance_km": 91.66734117354957,
+            "mean_ride_time_minutes": 37.03734774978015,
+            "max_ride_time_minutes": 86.52133489608404,
+            "ride_time_violations": 26,
+            "computation_time_seconds": 0.03640290000475943,
+            "complete_coverage": true,
+            "operationally_feasible": false,
+            "validation_checks": 20,
+            "passed_checks": 20
+        },
+        {
+            "algorithm": "Constrained Nearest Neighbour",
+            "student_count": 80,
+            "assigned_students": 69,
+            "unassigned_students": 11,
+            "coverage_percent": 86.25,
+            "available_buses": 4,
+            "used_buses": 4,
+            "distance_km": 87.8278864050123,
+            "mean_ride_time_minutes": 25.47549360765172,
+            "max_ride_time_minutes": 44.57877586943595,
+            "ride_time_violations": 0,
+            "computation_time_seconds": 1.3320283999928506,
+            "complete_coverage": false,
+            "operationally_feasible": false,
+            "validation_checks": 20,
+            "passed_checks": 20
+        }
+    ],
+    "tested_scenarios": 8,
+    "scenario_algorithm_runs": 16,
+    "total_checks": 360,
+    "passed_checks": 360,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "limitations": [
+        "Basic nearest neighbour does not enforce the maximum student ride time during route construction.",
+        "Constrained nearest neighbour may leave students unassigned.",
+        "Heuristic failure does not prove mathematical infeasibility.",
+        "Partial-coverage distances must not be used for direct savings comparisons.",
+        "Full-coverage basic baseline may violate operational service constraints."
+    ]
+}

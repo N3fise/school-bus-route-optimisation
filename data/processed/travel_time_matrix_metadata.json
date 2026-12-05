@@ -1,0 +1,650 @@
+{
+    "status": "Ready",
+    "algorithm": "Single-source Dijkstra",
+    "path_objective": "Shortest distance",
+    "edge_weight": "length",
+    "time_attribute": "travel_time",
+    "time_unit": "seconds",
+    "matrix_dtype": "float64",
+    "directed_network": true,
+    "dijkstra_calls": 306,
+    "master_matrix_shape": [
+        306,
+        306
+    ],
+    "scenario_matrix_shape": [
+        82,
+        82
+    ],
+    "generation_time_seconds": 62.04763900000398,
+    "scenario_extraction_time_seconds": 0.0023097000012057833,
+    "minimum_edge_speed_kph": 15.0,
+    "maximum_edge_speed_kph": 80.0,
+    "distance_mismatches": 0,
+    "maximum_distance_difference_m": 0.0,
+    "master_statistics": {
+        "location_count": 306,
+        "matrix_entries": 93636,
+        "directed_location_pairs": 93330,
+        "minimum_travel_time_seconds": 0.8822707068848297,
+        "maximum_travel_time_minutes": 19.647274056619395,
+        "mean_travel_time_minutes": 8.82463383993349,
+        "median_travel_time_minutes": 9.192437252245286,
+        "standard_deviation_minutes": 4.137085659052066,
+        "minimum_average_speed_kph": 24.99999999999998,
+        "maximum_average_speed_kph": 74.43761777578692,
+        "mean_average_speed_kph": 39.44965623332674,
+        "asymmetric_location_pairs": 44297,
+        "total_unordered_location_pairs": 46665,
+        "asymmetric_pair_percentage": 94.92553305475195,
+        "maximum_directional_difference_minutes": 10.715900343569025,
+        "memory_size_kb": 731.53125
+    },
+    "scenario_statistics": {
+        "location_count": 82,
+        "matrix_entries": 6724,
+        "directed_location_pairs": 6642,
+        "minimum_travel_time_seconds": 1.1322081113421638,
+        "maximum_travel_time_minutes": 19.647274056619395,
+        "mean_travel_time_minutes": 8.901995235960442,
+        "median_travel_time_minutes": 9.239803758802214,
+        "standard_deviation_minutes": 4.187329746465392,
+        "minimum_average_speed_kph": 24.99999999999999,
+        "maximum_average_speed_kph": 65.8575241388593,
+        "mean_average_speed_kph": 40.30150506322982,
+        "asymmetric_location_pairs": 3165,
+        "total_unordered_location_pairs": 3321,
+        "asymmetric_pair_percentage": 95.3026196928636,
+        "maximum_directional_difference_minutes": 10.715900343569025,
+        "memory_size_kb": 52.53125
+    },
+    "direct_school_statistics": {
+        "student_count": 80,
+        "minimum_direct_time_minutes": 1.2971427950300578,
+        "mean_direct_time_minutes": 8.56478045560498,
+        "maximum_direct_time_minutes": 13.97442427308733,
+        "configured_ride_time_limit_minutes": 45.0,
+        "direct_times_exceeding_limit": 0,
+        "route_feasibility_evaluated": false
+    },
+    "pickup_service_time_included": false,
+    "live_traffic_included": false,
+    "total_checks": 60,
+    "passed_checks": 60,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "checks": [
+        {
+            "check": "Master: Correct matrix dimensions",
+            "passed": true
+        },
+        {
+            "check": "Master: All values are finite",
+            "passed": true
+        },
+        {
+            "check": "Master: No negative travel times",
+            "passed": true
+        },
+        {
+            "check": "Master: Diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "Master: Distinct locations have positive times",
+            "passed": true
+        },
+        {
+            "check": "Master: Location IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Master: Node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Master: No unreachable locations",
+            "passed": true
+        },
+        {
+            "check": "Master: Average speeds are finite",
+            "passed": true
+        },
+        {
+            "check": "Master: Average speeds are positive",
+            "passed": true
+        },
+        {
+            "check": "Master: Average speeds respect maximum speed",
+            "passed": true
+        },
+        {
+            "check": "Master: Average speeds respect minimum speed",
+            "passed": true
+        },
+        {
+            "check": "Master: Travel times respect lower bound",
+            "passed": true
+        },
+        {
+            "check": "Master: Travel times respect upper bound",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Correct matrix dimensions",
+            "passed": true
+        },
+        {
+            "check": "Scenario: All values are finite",
+            "passed": true
+        },
+        {
+            "check": "Scenario: No negative travel times",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Diagonal is zero",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Distinct locations have positive times",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Location IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Scenario: No unreachable locations",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Average speeds are finite",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Average speeds are positive",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Average speeds respect maximum speed",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Average speeds respect minimum speed",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Travel times respect lower bound",
+            "passed": true
+        },
+        {
+            "check": "Scenario: Travel times respect upper bound",
+            "passed": true
+        },
+        {
+            "check": "All path distances match distance matrix",
+            "passed": true
+        },
+        {
+            "check": "Distance matrix source validation passed",
+            "passed": true
+        },
+        {
+            "check": "Master distance and time dimensions match",
+            "passed": true
+        },
+        {
+            "check": "Scenario distance and time dimensions match",
+            "passed": true
+        },
+        {
+            "check": "Reference DEPOT-001 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference DEPOT-001 -> PICKUP-0225",
+            "passed": true
+        },
+        {
+            "check": "Reference PICKUP-0225 -> PICKUP-0198",
+            "passed": true
+        },
+        {
+            "check": "Reference PICKUP-0198 -> PICKUP-0225",
+            "passed": true
+        },
+        {
+            "check": "Reference PICKUP-0225 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference PICKUP-0143 -> SCHOOL-001",
+            "passed": true
+        },
+        {
+            "check": "Reference SCHOOL-001 -> DEPOT-001",
+            "passed": true
+        },
+        {
+            "check": "Reference DEPOT-001 -> DEPOT-001",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0025 -> PICKUP-0212",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0026 -> PICKUP-0235",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0027 -> PICKUP-0168",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0054 -> PICKUP-0282",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0060 -> PICKUP-0027",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0083 -> PICKUP-0192",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0122 -> PICKUP-0250",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0131 -> PICKUP-0261",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0136 -> PICKUP-0068",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0152 -> PICKUP-0112",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0156 -> PICKUP-0038",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0160 -> PICKUP-0297",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0165 -> PICKUP-0134",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0199 -> PICKUP-0133",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0218 -> PICKUP-0239",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0224 -> PICKUP-0231",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0238 -> PICKUP-0196",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0255 -> PICKUP-0136",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0261 -> PICKUP-0252",
+            "passed": true
+        },
+        {
+            "check": "Sample PICKUP-0270 -> PICKUP-0018",
+            "passed": true
+        }
+    ],
+    "reference_routes": [
+        {
+            "origin_location": "DEPOT-001",
+            "destination_location": "SCHOOL-001",
+            "matrix_distance_m": 3599.3364703221296,
+            "route_distance_m": 3599.3364703221296,
+            "matrix_time_seconds": 506.8957730741904,
+            "route_time_seconds": 506.8957730741904,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "DEPOT-001",
+            "destination_location": "PICKUP-0225",
+            "matrix_distance_m": 3414.984186654155,
+            "route_distance_m": 3414.984186654155,
+            "matrix_time_seconds": 323.26001627658206,
+            "route_time_seconds": 323.26001627658206,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0225",
+            "destination_location": "PICKUP-0198",
+            "matrix_distance_m": 2215.8772610219166,
+            "route_distance_m": 2215.8772610219166,
+            "matrix_time_seconds": 194.76622094243493,
+            "route_time_seconds": 194.76622094243493,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0198",
+            "destination_location": "PICKUP-0225",
+            "matrix_distance_m": 2557.3484677603146,
+            "route_distance_m": 2557.3484677603146,
+            "matrix_time_seconds": 291.0707024505573,
+            "route_time_seconds": 291.0707024505573,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0225",
+            "destination_location": "SCHOOL-001",
+            "matrix_distance_m": 2298.7694174531566,
+            "route_distance_m": 2298.7694174531566,
+            "matrix_time_seconds": 285.3256966655602,
+            "route_time_seconds": 285.3256966655602,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0143",
+            "destination_location": "SCHOOL-001",
+            "matrix_distance_m": 739.8249552312931,
+            "route_distance_m": 739.8249552312931,
+            "matrix_time_seconds": 106.53479355330623,
+            "route_time_seconds": 106.53479355330623,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "SCHOOL-001",
+            "destination_location": "DEPOT-001",
+            "matrix_distance_m": 3584.4022184795003,
+            "route_distance_m": 3584.4022184795003,
+            "matrix_time_seconds": 353.9495705689387,
+            "route_time_seconds": 353.9495705689387,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "DEPOT-001",
+            "destination_location": "DEPOT-001",
+            "matrix_distance_m": 0.0,
+            "route_distance_m": 0.0,
+            "matrix_time_seconds": 0.0,
+            "route_time_seconds": 0.0,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        }
+    ],
+    "sampled_routes": [
+        {
+            "origin_location": "PICKUP-0025",
+            "destination_location": "PICKUP-0212",
+            "matrix_distance_m": 4647.795349460706,
+            "route_distance_m": 4647.795349460706,
+            "matrix_time_seconds": 504.5830728030507,
+            "route_time_seconds": 504.5830728030507,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0026",
+            "destination_location": "PICKUP-0235",
+            "matrix_distance_m": 32.66236537264013,
+            "route_distance_m": 32.66236537264013,
+            "matrix_time_seconds": 4.70338061366018,
+            "route_time_seconds": 4.70338061366018,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0027",
+            "destination_location": "PICKUP-0168",
+            "matrix_distance_m": 6175.804526064277,
+            "route_distance_m": 6175.804526064277,
+            "matrix_time_seconds": 508.0607821706377,
+            "route_time_seconds": 508.0607821706377,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0054",
+            "destination_location": "PICKUP-0282",
+            "matrix_distance_m": 7850.241226757182,
+            "route_distance_m": 7850.241226757182,
+            "matrix_time_seconds": 692.9575713058921,
+            "route_time_seconds": 692.9575713058921,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0060",
+            "destination_location": "PICKUP-0027",
+            "matrix_distance_m": 6242.286218837312,
+            "route_distance_m": 6242.286218837312,
+            "matrix_time_seconds": 528.7296774742161,
+            "route_time_seconds": 528.7296774742161,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0083",
+            "destination_location": "PICKUP-0192",
+            "matrix_distance_m": 3366.535985201253,
+            "route_distance_m": 3366.535985201253,
+            "matrix_time_seconds": 241.91356601158768,
+            "route_time_seconds": 241.91356601158768,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0122",
+            "destination_location": "PICKUP-0250",
+            "matrix_distance_m": 8982.7042617095,
+            "route_distance_m": 8982.7042617095,
+            "matrix_time_seconds": 778.3755200280411,
+            "route_time_seconds": 778.3755200280411,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0131",
+            "destination_location": "PICKUP-0261",
+            "matrix_distance_m": 536.7575966059433,
+            "route_distance_m": 536.7575966059433,
+            "matrix_time_seconds": 46.24359430717878,
+            "route_time_seconds": 46.24359430717878,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0136",
+            "destination_location": "PICKUP-0068",
+            "matrix_distance_m": 5730.21458752803,
+            "route_distance_m": 5730.21458752803,
+            "matrix_time_seconds": 534.8254542368853,
+            "route_time_seconds": 534.8254542368853,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0152",
+            "destination_location": "PICKUP-0112",
+            "matrix_distance_m": 10439.853886133114,
+            "route_distance_m": 10439.853886133114,
+            "matrix_time_seconds": 942.0511595276672,
+            "route_time_seconds": 942.0511595276672,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0156",
+            "destination_location": "PICKUP-0038",
+            "matrix_distance_m": 2226.6065914652004,
+            "route_distance_m": 2226.6065914652004,
+            "matrix_time_seconds": 251.5546017187221,
+            "route_time_seconds": 251.5546017187221,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0160",
+            "destination_location": "PICKUP-0297",
+            "matrix_distance_m": 3309.3522604389946,
+            "route_distance_m": 3309.3522604389946,
+            "matrix_time_seconds": 295.39823588092344,
+            "route_time_seconds": 295.39823588092344,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0165",
+            "destination_location": "PICKUP-0134",
+            "matrix_distance_m": 2157.29662731853,
+            "route_distance_m": 2157.29662731853,
+            "matrix_time_seconds": 211.4299700261431,
+            "route_time_seconds": 211.4299700261431,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0199",
+            "destination_location": "PICKUP-0133",
+            "matrix_distance_m": 5787.91944071317,
+            "route_distance_m": 5787.91944071317,
+            "matrix_time_seconds": 506.8929381951149,
+            "route_time_seconds": 506.8929381951149,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0218",
+            "destination_location": "PICKUP-0239",
+            "matrix_distance_m": 10686.383015516169,
+            "route_distance_m": 10686.383015516169,
+            "matrix_time_seconds": 956.5273162473558,
+            "route_time_seconds": 956.5273162473558,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0224",
+            "destination_location": "PICKUP-0231",
+            "matrix_distance_m": 9887.603304813907,
+            "route_distance_m": 9887.603304813907,
+            "matrix_time_seconds": 869.8488442536433,
+            "route_time_seconds": 869.8488442536433,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0238",
+            "destination_location": "PICKUP-0196",
+            "matrix_distance_m": 4851.181704029656,
+            "route_distance_m": 4851.181704029656,
+            "matrix_time_seconds": 469.3934498682926,
+            "route_time_seconds": 469.3934498682926,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0255",
+            "destination_location": "PICKUP-0136",
+            "matrix_distance_m": 8361.882644229228,
+            "route_distance_m": 8361.882644229228,
+            "matrix_time_seconds": 696.8814130295373,
+            "route_time_seconds": 696.8814130295373,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0261",
+            "destination_location": "PICKUP-0252",
+            "matrix_distance_m": 4934.700056723204,
+            "route_distance_m": 4934.700056723204,
+            "matrix_time_seconds": 458.5913613119727,
+            "route_time_seconds": 458.5913613119727,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        },
+        {
+            "origin_location": "PICKUP-0270",
+            "destination_location": "PICKUP-0018",
+            "matrix_distance_m": 7370.3578524717295,
+            "route_distance_m": 7370.3578524717295,
+            "matrix_time_seconds": 574.9217543074807,
+            "route_time_seconds": 574.9217543074807,
+            "distance_matches": true,
+            "time_matches": true,
+            "passed": true
+        }
+    ],
+    "source_fingerprints": {
+        "road_network_sha256": "a00daed2abdebc52d8a64f7ad227dc139dc987fa63a876429dc5316c695d0ead",
+        "routing_locations_sha256": "5149470506bd87d0ef12548c451b39bd7ddc24cc7849fca4cec4861a9ad2d0b3",
+        "distance_matrix_sha256": "80cdba0ae870782a4903a55197eb35ee2a96672e54b6d3471d7da509c30671e7"
+    },
+    "files": {
+        "master_matrix": "data/processed/master_travel_time_matrix.npz",
+        "scenario_matrix": "data/processed/default_scenario_travel_time_matrix.npz",
+        "master_csv": "data/results/master_travel_time_matrix.csv",
+        "scenario_csv": "data/results/default_scenario_travel_time_matrix.csv"
+    },
+    "limitations": [
+        "Travel times follow shortest-distance paths.",
+        "Travel times are modelled estimates.",
+        "Live traffic is not included.",
+        "Pickup service times are not included.",
+        "Direct school travel times are not actual student ride times.",
+        "Multi-stop route feasibility has not been evaluated.",
+        "Physical bus accessibility is not fully verified."
+    ]
+}

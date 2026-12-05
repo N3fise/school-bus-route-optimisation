@@ -1,0 +1,29 @@
+{
+    "scenario_id": "SCENARIO-080-SEED-42",
+    "student_count": 80,
+    "random_seed": 42,
+    "school_name": "Doha College - Al Wajba Campus",
+    "unique_student_ids": 80,
+    "unique_home_candidates": 80,
+    "unique_pickup_nodes": 80,
+    "total_demand": 80,
+    "missing_values": 0,
+    "mean_home_to_pickup_distance_m": 56.96,
+    "maximum_home_to_pickup_distance_m": 136.38,
+    "mean_home_to_school_distance_km": 3.436,
+    "maximum_home_to_school_distance_km": 4.996,
+    "pickup_service_seconds": 30,
+    "maximum_ride_time_minutes": 45,
+    "target_arrival_time": "06:50",
+    "shared_pickup_enabled": false,
+    "sampling_method": "Uniform sampling of unique pickup nodes without replacement, followed by random selection of one associated home candidate",
+    "data_type": "Synthetic",
+    "generation_date": "2026-12-04",
+    "limitations": [
+        "No actual student records are used.",
+        "Student distribution is not population-weighted.",
+        "Home-to-pickup distances are straight-line.",
+        "Pickup locations are modelled road nodes.",
+        "Route feasibility has not yet been evaluated."
+    ]
+}

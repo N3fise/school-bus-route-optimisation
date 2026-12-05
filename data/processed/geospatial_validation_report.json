@@ -1,0 +1,149 @@
+{
+    "total_checks": 33,
+    "passed_checks": 33,
+    "failed_checks": 0,
+    "all_checks_passed": true,
+    "checks": [
+        {
+            "check": "Road graph is directed",
+            "passed": true
+        },
+        {
+            "check": "Road graph is strongly connected",
+            "passed": true
+        },
+        {
+            "check": "Road node count matches metadata",
+            "passed": true
+        },
+        {
+            "check": "Road edge count matches metadata",
+            "passed": true
+        },
+        {
+            "check": "School is verified",
+            "passed": true
+        },
+        {
+            "check": "Depot is synthetic",
+            "passed": true
+        },
+        {
+            "check": "Home candidate IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Pickup node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Routing location IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "Routing node IDs are unique",
+            "passed": true
+        },
+        {
+            "check": "No missing routing location values",
+            "passed": true
+        },
+        {
+            "check": "All routing nodes exist in graph",
+            "passed": true
+        },
+        {
+            "check": "Sufficient home candidates",
+            "passed": true
+        },
+        {
+            "check": "Sufficient unique pickup nodes",
+            "passed": true
+        },
+        {
+            "check": "Home count matches metadata",
+            "passed": true
+        },
+        {
+            "check": "Pickup count matches metadata",
+            "passed": true
+        },
+        {
+            "check": "All road lengths are positive and finite",
+            "passed": true
+        },
+        {
+            "check": "All travel times are positive and finite",
+            "passed": true
+        },
+        {
+            "check": "All homes are within catchment radius",
+            "passed": true
+        },
+        {
+            "check": "No homes inside school campus",
+            "passed": true
+        },
+        {
+            "check": "No pickup points inside school campus",
+            "passed": true
+        },
+        {
+            "check": "No homes intersect mapped water",
+            "passed": true
+        },
+        {
+            "check": "No pickup points intersect mapped water",
+            "passed": true
+        },
+        {
+            "check": "All pickup assignments have valid coordinates",
+            "passed": true
+        },
+        {
+            "check": "All home-to-pickup distances satisfy limit",
+            "passed": true
+        },
+        {
+            "check": "Stored pickup distances match recalculated values",
+            "passed": true
+        },
+        {
+            "check": "Routing coordinates match road graph",
+            "passed": true
+        },
+        {
+            "check": "School boundary geometries are valid",
+            "passed": true
+        },
+        {
+            "check": "Residential areas geometries are valid",
+            "passed": true
+        },
+        {
+            "check": "Water areas geometries are valid",
+            "passed": true
+        },
+        {
+            "check": "Home points geometries are valid",
+            "passed": true
+        },
+        {
+            "check": "Pickup points geometries are valid",
+            "passed": true
+        },
+        {
+            "check": "Road network geometries are valid",
+            "passed": true
+        }
+    ],
+    "validation_date": "2026-12-04",
+    "limitations": [
+        "Water checks use mapped OSM water polygons.",
+        "Pickup distances are straight-line distances.",
+        "Physical stopping safety is not verified.",
+        "School access node is provisional.",
+        "Depot is a synthetic routing origin.",
+        "Visual inspection must be performed separately."
+    ]
+}

@@ -1,0 +1,78 @@
+.stApp {
+    background-color: #F4F7FB;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #103B46;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #103B46;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+h1, h2, h3 {
+    color: #103B46;
+}
+
+.section-banner {
+    background: linear-gradient(
+        120deg, #103B46, #0D9488
+    );
+    color: white;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.section-banner h2 {
+    color: white;
+    margin: 0;
+}
+
+.section-banner p {
+    color: #D8EEEE;
+    margin-bottom: 0;
+}
+
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+/* Responsive presentation */
+[data-testid="stMetric"] { min-width: 0; min-height: 108px; padding: 16px; }
+[data-testid="stMetricLabel"] { white-space: normal; }
+[data-testid="stMetricValue"] { font-size: clamp(1.2rem, 2vw, 1.8rem); }
+[data-testid="stMetricValue"] > div { white-space: normal; overflow-wrap: anywhere; }
+[data-testid="stSidebar"] [role="radiogroup"] { gap: 0.35rem; }
+[data-testid="stSidebar"] hr { border-color: rgba(255,255,255,.2); }
+[data-testid="stPlotlyChart"], [data-testid="stDataFrame"] { max-width: 100%; min-width: 0; }
+.section-banner { padding: 20px 24px; }
+@media (max-width: 768px) {
+  .block-container { padding: 2rem 1rem 1rem; }
+  .section-banner { padding: 16px; }
+  .section-banner h2 { font-size: 1.35rem; }
+  [data-testid="stMetric"] { min-height: 0; padding: 12px; }
+  [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex: 1 1 100%; min-width: 0; }
+}
