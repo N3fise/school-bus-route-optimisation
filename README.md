@@ -135,6 +135,9 @@ Additional screenshots are organised by application module.
 | Fleet Strategy & Trade-offs | [View screenshots](screenshots/07_fleet_strategy/) |
 | Pickup Strategy & Accessibility | [View screenshots](screenshots/08_pickup_strategy/) |
 | Data Sources & Methodology | [View screenshots](screenshots/09_data_methodology/) |
+| Reliability & Disruption Analysis | [View screenshots](screenshots/10_reliability_analysis/) |
+| Integrated Fleet & Pickup Optimisation | [View screenshots](screenshots/11_integrated_optimisation/) |
+| Sustainability & CO2 Analysis | [View screenshots](screenshots/12_sustainability/) |
 
 ### Supporting Documentation
 
@@ -576,7 +579,10 @@ school-bus-route-optimisation/
 │   ├── route_map.py
 │   ├── fleet_strategy.py
 │   ├── shared_pickup_map.py
-│   └── shared_pickup_strategy.py
+│   ├── shared_pickup_strategy.py
+│   ├── reliability_analysis.py
+│   ├── integrated_optimisation.py
+│   └── sustainability.py
 ├── config/
 │   └── scenario.json
 ├── data/
