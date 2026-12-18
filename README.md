@@ -2,14 +2,6 @@
 
 ### School Transportation Intelligence & Decision Support
 
-**Technical Affairs & Innovation — Mowasalat (Karwa)**
-
-![Python](https://img.shields.io/badge/Python-3.12.3-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
-![OR-Tools](https://img.shields.io/badge/Optimisation-OR--Tools-green)
-![Tests](https://img.shields.io/badge/Tests-117%20Passed-brightgreen)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-
 ## 1. Project Overview
 
 This project is an interactive school transportation decision-support application developed as an independent technical assessment for the Technical Affairs & Innovation team at Mowasalat (Karwa).
