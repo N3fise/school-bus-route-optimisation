@@ -47,9 +47,21 @@ The default scenario models morning school transportation for 80 synthetic stude
 
 These results represent a modelled demonstration scenario rather than actual Mowasalat operational performance.
 
+### V2 — Extended Decision Support
+
+The second development phase introduces three additional analytical capabilities:
+
+- **Operational Reliability:** Nine disruption scenarios and 18 strategy evaluations compare existing routes with recovery optimisation under fleet failures, traffic delays and demand growth.
+- **Integrated Optimisation:** Twelve fleet and pickup combinations are evaluated using operational constraints and Pareto-based trade-off analysis. Three validated combinations were obtained.
+- **Sustainability Analysis:** Estimated diesel-related CO2 emissions, per-student emissions and configurable annual environmental projections.
+
+The Shared Pickup strategy reduced pickup stops from 80 to 74 and estimated fuel consumption by 1.87% relative to the integrated Individual Pickup reference. Under an illustrative 180-day morning pickup schedule, the estimated annual CO2 saving is 213.45 kg.
+
+All experiments use synthetic student demand and modelled operational assumptions. Results are precomputed, and unsuccessful solver searches are not presented as proof of mathematical infeasibility.
+
 ## 3. Application Features
 
-The application consists of eight interactive dashboard pages.
+The application consists of eleven interactive dashboard pages.
 
 | Dashboard Page | Purpose |
 |---|---|
@@ -60,6 +72,9 @@ The application consists of eight interactive dashboard pages.
 | Fleet & Cost Analysis | Fuel consumption, cost estimation and annual projections |
 | Fleet Strategy & Trade-offs | Mixed-fleet comparison and decision-support analysis |
 | Pickup Strategy & Accessibility | Individual, shared and hybrid pickup planning |
+| Reliability & Disruption Analysis | Operational stress testing and recovery planning |
+| Integrated Fleet & Pickup Optimisation | Joint fleet and pickup strategy comparison |
+| Sustainability & CO2 Analysis | Estimated emissions and annual environmental savings |
 | Data Sources & Methodology | Data provenance, assumptions and technical methodology |
 
 ### Core Features
@@ -607,7 +622,11 @@ The project includes automated tests covering routing infrastructure, student da
 
 **Automated test success rate: 100%.**
 
-Additional development-stage validation included geospatial data checks, routing matrix verification, solver feasibility checks, route geometry verification and manual dashboard testing.
+### V2 Validation
+
+The existing 117 automated regression tests were rerun successfully after the V2 integration.
+
+Additional smoke tests validated scenario completeness, strategy comparisons, Pareto eligibility, emission calculations, annual projection scaling and chart serialization across all three new dashboard components.
 
 The final development environment also passed Python compilation and dependency consistency checks.
 
@@ -677,9 +696,6 @@ Integrate real-time and historical traffic data to improve travel-time estimatio
 
 Coordinate shared fleets across multiple schools with different schedules, destinations and operational requirements.
 
-### Operational Disruption and What-If Analysis
-
-Evaluate alternative transportation plans in response to vehicle breakdowns, road closures, unexpected demand changes and other operational disruptions.
 
 ### AI-Based Demand Forecasting
 
@@ -688,16 +704,6 @@ Use historical transportation and enrolment data to anticipate future demand, im
 ### Pickup Safety Scoring
 
 Develop a location assessment framework incorporating pedestrian infrastructure, road characteristics, crossing availability, traffic conditions and accessibility requirements.
-
-### Environmental Impact Analysis
-
-Estimate carbon emissions associated with fuel consumption and quantify the potential environmental benefits of route optimisation.
-
-My long-term vision is to evolve this solution from a route optimisation application into a scalable, data-driven school transportation intelligence and decision-support platform.
-
-Rather than maximising the number of features within the available timeframe, I focused on establishing a solid technical foundation that can support future innovation and operational integration.
-
-These enhancements are proposed future developments and are not implemented features of the current application.
 
 ## 19. References and Attribution
 
@@ -711,6 +717,7 @@ These enhancements are proposed future developments and are not implemented feat
 - Streamlit: https://streamlit.io/
 - Alternative Fuels Data Center: https://afdc.energy.gov/
 - Qatar News Agency: https://qna.org.qa/
+- US EPA (2025), Emission Factors for Greenhouse Gas Inventories, Table 2: https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf
 
 Geospatial data © OpenStreetMap contributors, available under the Open Database License (ODbL).
 

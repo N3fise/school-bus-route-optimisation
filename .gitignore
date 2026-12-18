@@ -58,3 +58,15 @@ data/cache/*
 build/
 dist/
 *.egg-info/
+# Precomputed research results for V2 dashboard
+!data/results/reliability/
+data/results/reliability/*
+!data/results/reliability/reliability_results.csv
+
+!data/results/integrated_optimisation/
+data/results/integrated_optimisation/*
+!data/results/integrated_optimisation/integrated_results.csv
+
+!data/results/sustainability/
+data/results/sustainability/*
+!data/results/sustainability/sustainability_results.csv

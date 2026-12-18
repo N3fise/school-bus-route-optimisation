@@ -12,15 +12,12 @@ from src.routing.routing_data import (
     load_config,
     load_road_network,
 )
-
 from src.routing.matrix_cache import (
     get_scenario_matrices,
 )
-
 from src.data_generation.generate_students import (
     generate_students,
 )
-
 from src.data_generation.upload_students import load_uploaded_students
 
 from src.optimisation.route_models import BusSpec
@@ -28,28 +25,32 @@ from src.optimisation.route_models import BusSpec
 from src.optimisation.basic_baseline import (
     solve_basic_nearest_neighbour,
 )
-
 from src.optimisation.ortools_solver import (
     solve_ortools,
 )
-
 from src.optimisation.initial_solution import (
     find_initial_solution,
 )
-
 from src.analytics.fuel_cost import (
     calculate_solution_fuel_cost,
     calculate_savings,
 )
-
 from src.analytics.student_experience import (
     calculate_student_experience,
 )
-
 from components.route_map import create_route_map
 from components.fleet_strategy import render_fleet_strategy
 from components.shared_pickup_strategy import (
     render_shared_pickup_strategy
+)
+from components.reliability_analysis import (
+    render_reliability_analysis,
+)
+from components.integrated_optimisation import (
+    render_integrated_optimisation,
+)
+from components.sustainability import (
+    render_sustainability,
 )
 
 
@@ -1560,6 +1561,7 @@ def render_methodology(state):
     )
     st.subheader("Algorithmic Architecture")
 
+
     st.markdown("""
     | Algorithm / Technique | Application |
     |---|---|
@@ -1574,6 +1576,10 @@ def render_methodology(state):
     | Warm Start | Feasible initial route assignment |
     | Guided Local Search | Iterative route improvement |
     | Bounded Dijkstra | Pedestrian walking-distance estimation |
+    | Scenario-Based Stress Testing | Fleet failures, traffic delays and demand growth |
+    | Recovery Optimisation | Replanning under disrupted operational constraints |
+    | Pareto Dominance Analysis | Comparison of validated fleet and pickup combinations |
+    | Emission Factor Modelling | Estimated direct CO2 emissions from diesel consumption |
     """)
 
     st.info(
@@ -1628,12 +1634,56 @@ def render_methodology(state):
             "Source": "Configured Qatar diesel reference",
             "Data Type": "Adjustable reference",
         },
+                {
+            "Component": "Disruption Scenarios",
+            "Source": "Project-defined experimental scenarios",
+            "Data Type": "Synthetic assumptions",
+        },
+
+        {
+            "Component": "Integrated Strategy Results",
+            "Source": "OR-Tools fleet and pickup experiments",
+            "Data Type": "Modelled results",
+        },
+
+        {
+            "Component": "Diesel CO2 Emission Factor",
+            "Source": "US EPA 2025, Table 2",
+            "Data Type": "External reference",
+        },
     ])
 
     show_formatted_table(
         sources,
         hide_index=True,
         use_container_width=True,
+    )
+
+    st.subheader("Extended Decision Support Methodology")
+
+    st.markdown("""
+    | Analysis | Method | Experimental Scope |
+    |---|---|---|
+    | Operational Reliability | Stress testing and route replanning | 9 scenarios, 18 evaluations |
+    | Integrated Optimisation | Fleet and pickup strategy comparison | 12 configurations |
+    | Sustainability | Fuel-based direct CO2 estimation | Validated morning pickup solutions |
+    """)
+
+    st.markdown(
+        "**Emission factor source:** "
+        "[US EPA — Emission Factors for Greenhouse "
+        "Gas Inventories 2025, Table 2]"
+        "(https://www.epa.gov/system/files/documents/"
+        "2025-01/ghg-emission-factors-hub-2025.pdf)"
+    )
+
+    st.info(
+        "The extended analyses use precomputed synthetic "
+        "experiments independently of the active dashboard "
+        "scenario. Solver results are subject to search "
+        "budgets. Environmental projections represent "
+        "estimated direct diesel combustion CO2 from "
+        "morning pickup operations only."
     )
 
     st.subheader("Routing Methodology")
@@ -1782,21 +1832,16 @@ def main():
         page = st.radio(
             "Navigation",
             [
-
                 "Executive Overview",
-
                 "Scenario Builder",
-
                 "Route Optimisation",
-
                 "Student Experience",
-
                 "Fleet & Cost Analysis",
-               
                 "Fleet Strategy & Trade-offs",
-                
                 "Pickup Strategy & Accessibility",
-
+                "Reliability & Disruption Analysis",
+                "Integrated Fleet & Pickup Optimisation",
+                "Sustainability & CO2 Analysis",
                 "Data Sources & Methodology",
             ],
             label_visibility="collapsed",
@@ -1879,6 +1924,18 @@ def main():
     elif page == "Pickup Strategy & Accessibility":
 
         render_shared_pickup_strategy(state, banner=banner)
+
+    elif page == "Reliability & Disruption Analysis":
+
+        render_reliability_analysis(banner=banner)
+
+    elif page == "Integrated Fleet & Pickup Optimisation":
+
+        render_integrated_optimisation(banner=banner)
+
+    elif page == "Sustainability & CO2 Analysis":
+
+        render_sustainability(banner=banner)
 
     st.divider()
 
